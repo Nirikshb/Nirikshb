@@ -2,9 +2,11 @@
 
 # Niriksh Bharti
 
-### Frontend Engineer · React / Next.js / TypeScript
+### Frontend Engineer → Full Stack Engineer
 
-I build interfaces for complex products: dashboards, data tools, and workflows that need to feel simple.
+#### React / Next.js / TypeScript · NestJS / TypeORM
+
+I build the frontend first, then connect it to the backend, turning complex workflows into products that feel simple.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Nirikshb-181717?style=flat-square&logo=github)](https://github.com/Nirikshb)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:niriksh143@gmail.com)
@@ -20,7 +22,7 @@ I build interfaces for complex products: dashboards, data tools, and workflows t
 
 ## Where I'm heading
 
-Frontend is my home base. I’m deliberately building deeper backend fluency through projects and product work — designing APIs, modeling data, and connecting the full path from UI to database with **NestJS, Node.js, MySQL, TypeORM, and Redis**.
+Frontend is my strongest layer, and I’m actively moving toward full stack work. I’m building projects end to end with **NestJS, TypeORM, MySQL, and Redis** so I can own the path from React UI to API to database.
 
 ## Tools I reach for
 
