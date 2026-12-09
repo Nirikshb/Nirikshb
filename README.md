@@ -2,7 +2,7 @@
 
 # Niriksh Bharti
 
-### Frontend Engineer → Full Stack Engineer
+### Software Engineer · Frontend & Full Stack
 
 #### React / Next.js / TypeScript · NestJS / TypeORM
 
